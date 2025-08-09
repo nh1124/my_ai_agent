@@ -1,0 +1,29 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Generated project data and logs
+/projects/
+/my_ai_agent/logs/
+*.log
+
+# IDE and editor configuration
+.vscode/
+.idea/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
